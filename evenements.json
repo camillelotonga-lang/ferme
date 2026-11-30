@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "nom": "Pluie battante",
+    "type": "positif",
+    "effet_eau": 1,
+    "description": "Une forte pluie arrose la région (+1 eau)."
+  },
+  {
+    "id": 2,
+    "nom": "Marchand généreux",
+    "type": "positif",
+    "effet_argent": 5,
+    "description": "Un marchand itinérant vous donne une pièce de 5€."
+  },
+  {
+    "id": 3,
+    "nom": "Sécheresse",
+    "type": "negatif",
+    "effet_pousse_retard": 1,
+    "description": "Le soleil plombe la terre, retardant la pousse de 1 tour."
+  },
+  {
+    "id": 4,
+    "nom": "Bouquet surprise",
+    "type": "positif",
+    "effet_stock_fleurs": 3,
+    "description": "Des fleurs sauvages ont été découvertes (+3 fleurs)."
+  },
+  {
+    "id": 5,
+    "nom": "Voleur",
+    "type": "negatif",
+    "effet_argent": -5,
+    "description": "Un maraudeur vous dérobe 5€ durant la nuit."
+  },
+  {
+    "id": 6,
+    "nom": "Journée calme",
+    "type": "neutre",
+    "description": "Rien de particulier ne se produit aujourd'hui."
+  }
+]

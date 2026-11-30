@@ -1,0 +1,18 @@
+{
+  "grange": {
+    "nom": "Grange",
+    "etapes_max": 3,
+    "cout_etape": 5,
+    "bonus_eau": 2,
+    "frequence_tours": 2,
+    "description": "Fournit +2 eau tous les 2 tours une fois entièrement réparée."
+  },
+  "puits": {
+    "nom": "Puits",
+    "tour_deblocage": 8,
+    "cout_construction": 20,
+    "eau_puisee_par_action": 1,
+    "symbole_carte": "W",
+    "description": "Permet de puiser de l'eau chaque jour une fois construit."
+  }
+}
