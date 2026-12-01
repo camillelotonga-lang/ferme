@@ -1,7 +1,3 @@
-"""
-ferme.py - Gestion des actions sur la ferme (plantation, arrosage, grange, puits) sans le module os.
-"""
-
 TYPES_CULTURES = {
     "a": {"nom": "Fleurs", "symbole": "flw", "cout": 10, "pousse": 2, "eau_requise": 1, "rendement": 6, "valeur": 6},
     "b": {"nom": "Pommes de terre", "symbole": "pdt", "cout": 15, "pousse": 4, "eau_requise": 1, "rendement": 6, "valeur": 8},
@@ -10,10 +6,8 @@ TYPES_CULTURES = {
 }
 
 def action_planter(etat, grid_size=5):
-    """
-    Gere le choix et le placement d'une culture sur la carte.
-    """
-    print("\n--- CHOIX DE LA CULTURE ---")
+    #emplacement des parterre sur carte au choix
+    print("\n... CHOIX DES CULTURES ...")
     for key, item in TYPES_CULTURES.items():
         print(f"{key}) {item['nom']} : Coût: {item['cout']}€ | Temps de pousse: {item['pousse']} tours | Eau: {item['eau_requise']} | Prix vente: {item['valeur']}€/unité")
     
