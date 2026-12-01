@@ -31,7 +31,7 @@ def action_planter(etat, grid_size=5):
         print(" Erreur : Veuillez entrer des nombres entiers valides pour la position.")
         return
 
-    if etat['carte'][r][c] not in [".", "G"]:
+    if etat['carte'][r][c] !=".":
         print(" Cette case est déjà occupée !")
         return
 
