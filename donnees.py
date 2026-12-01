@@ -1,6 +1,3 @@
-"""
-donnees.py - Chargement des donnees externes au format JSON sans le module os.
-"""
 import json
 
 def charger_json(chemin_fichier):
