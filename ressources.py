@@ -1,7 +1,3 @@
-"""
-ressources.py - Gestion de l'argent, de l'eau, des stocks et des ventes sans le module os.
-"""
-
 VALEURS_VENTE = {
     "fleurs": 6,
     "pdt": 8,
