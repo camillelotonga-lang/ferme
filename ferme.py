@@ -1,24 +1,24 @@
-TYPES_CULTURES = {
-    "a": {"nom": "Fleurs", "symbole": "flw", "cout": 10, "pousse": 2, "eau_requise": 1, "rendement": 6, "valeur": 6},
-    "b": {"nom": "Pommes de terre", "symbole": "pdt", "cout": 15, "pousse": 4, "eau_requise": 1, "rendement": 6, "valeur": 8},
-    "c": {"nom": "Carottes", "symbole": "car", "cout": 15, "pousse": 3, "eau_requise": 2, "rendement": 6, "valeur": 11},
-    "d": {"nom": "Pommes", "symbole": "pom", "cout": 20, "pousse": 6, "eau_requise": 2, "rendement": 6, "valeur": 15}
+Plantation = {
+    "a": {"nom": "Fleurs", "symbole": "flw", "cout": 10, "pousse": 2, "eau_pousse": 1, "rendement": 6, "valeur": 6},
+    "b": {"nom": "Pommes de terre", "symbole": "pdt", "cout": 15, "pousse": 4, "eau_pousse": 1, "rendement": 6, "valeur": 8},
+    "c": {"nom": "Carottes", "symbole": "car", "cout": 15, "pousse": 3, "eau_pousse": 2, "rendement": 6, "valeur": 11},
+    "d": {"nom": "Pommes", "symbole": "pom", "cout": 20, "pousse": 6, "eau_pousse": 2, "rendement": 6, "valeur": 15}
 }
 
 def action_planter(etat, grid_size=5):
     #emplacement des parterre sur carte au choix
     print("\n... CHOIX DES CULTURES ...")
-    for key, item in TYPES_CULTURES.items():
-        print(f"{key}) {item['nom']} : Coût: {item['cout']}€ | Temps de pousse: {item['pousse']} tours | Eau: {item['eau_requise']} | Prix vente: {item['valeur']}€/unité")
+    for n, o in TYPES_CULTURES.items():
+        print(f"{n}) {o['nom']} : Coût: {o['cout']}€ | Temps de pousse: {o['pousse']} tours | Eau: {o['eau_requise']} | Prix vente: {o['valeur']}€/unité")
     
     choix = input("Votre choix (a/b/c/d ou entrée pour annuler) : ").strip().lower()
     if choix not in TYPES_CULTURES:
         print("Action annulée ou option invalide.")
         return
 
-    culture = TYPES_CULTURES[choix]
+    culture = Plantation[choix]
     if etat['money'] < culture['cout']:
-        print(f" Solde insuffisant ! Il vous faut {culture['cout']}€ (vous avez {etat['money']}€).")
+        print(f" Solde insuffisant ! Il te faut {culture['cout']}€ (tu as {etat['money']}€).")
         return
 
     try:
