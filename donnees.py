@@ -1,4 +1,4 @@
-""
+"""
 donnees.py - Chargement des donnees externes au format JSON (sans os, sans try/except).
 Le fichier est cherché dans data/ puis dans le dossier courant.
 """
