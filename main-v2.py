@@ -67,10 +67,7 @@ def choisir_seed():
 
 
 def main():
-    print("*" * 60)
-    print("        BIENVENUE À LA FERME - SIMULATION EN PYTHON         ")
-    print("*" * 60)
-
+    print("     BIENVENUE À LA FERME - SIMULATION EN PYTHON     ")
     etat = {
         "money": MONEY_INITIAL,
         "eau": EAU_INITIALE,
@@ -80,7 +77,7 @@ def main():
         "reparations": 0,
         "grange_finie": False,
         "puit": False,
-        "carte": initialiser_carte(GRID_SIZE),
+        "carte": initialiser_carte(taille),
         "stocks": {c['stock']: 0 for c in TYPES_CULTURES.values()},
         "cultures_actives": [],
         "batiments": charger_batiments(),
