@@ -9,7 +9,7 @@ VALEURS_VENTE = {
     "pommes": 15
 }
 
-def afficher_etat(etat, max_tours=50, objectif_money=250):
+def afficher_etat(etat, max_tours=50, objectif_money=500):
     """
     Affiche l'etat courant des ressources et batiments.
     """
