@@ -12,7 +12,7 @@ def afficher_carte(carte):
     taille = len(carte[0])
     tete = "    " + " ".join([str(c) for c in range(taille)])
     print(tete)
-    print("Légende : G = Grange, . = Terre libre, F = Fleurs, P = Pdt, C = Carottes, A = Pommes, W = Puits\n")
+    print("Légende : G = Grange, . = Terre libre, F = Fleurs, P = Pdt, C = Carottes, O = Pommes, U = Puits\n")
 
 def trouver_case_libre(carte, preferee=(4, 4)):
     """Retourne la case préférée si libre, sinon la première case libre, sinon None."""
