@@ -1,8 +1,8 @@
 Plantation = {
-    "a": {"nom": "Fleurs", "symbole": "flw", "cout": 10, "pousse": 2, "eau_pousse": 1, "rendement": 6, "valeur": 6},
-    "b": {"nom": "Pommes de terre", "symbole": "pdt", "cout": 15, "pousse": 4, "eau_pousse": 1, "rendement": 6, "valeur": 8},
-    "c": {"nom": "Carottes", "symbole": "car", "cout": 15, "pousse": 3, "eau_pousse": 2, "rendement": 6, "valeur": 11},
-    "d": {"nom": "Pommes", "symbole": "pom", "cout": 20, "pousse": 6, "eau_pousse": 2, "rendement": 6, "valeur": 15}
+    "a": {"nom": "Fleurs", "symbole": "F", "cout": 10, "pousse": 2, "eau_pousse": 1, "rendement": 6, "valeur": 6},
+    "b": {"nom": "Pommes de terre", "symbole": "P", "cout": 15, "pousse": 4, "eau_pousse": 1, "rendement": 6, "valeur": 8},
+    "c": {"nom": "Carottes", "symbole": "C", "cout": 15, "pousse": 3, "eau_pousse": 2, "rendement": 6, "valeur": 11},
+    "d": {"nom": "Pommes", "symbole": "O", "cout": 20, "pousse": 6, "eau_pousse": 2, "rendement": 6, "valeur": 15}
 }
 
 def action_planter(etat, grid_size=5):
@@ -40,7 +40,7 @@ def action_planter(etat, grid_size=5):
     etat['cultures_actives'].append({
         "type": culture['nom'],
         "symbole": culture['symbole'],
-        "pos": (r, c),
+        "position": (r, c),
         "tours_restants": culture['pousse'],
         "rendement": culture['rendement'],
         "valeur": culture['valeur']
