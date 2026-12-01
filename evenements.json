@@ -11,7 +11,7 @@
     "nom": "Marchand généreux",
     "type": "positif",
     "effet_argent": 5,
-    "description": "Un marchand itinérant vous donne +5€."
+    "description": "Un marchand itinérant te donne 5€. (+5€)."
   },
   {
     "id": 3,
