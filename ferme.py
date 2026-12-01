@@ -1,3 +1,6 @@
+
+from carte import trouver_case_libre
+
 TYPES-CULTURES = {
     "a": {"nom": "Fleurs", "symbole": "F", "cout": 10, "pousse": 2, "eau_pousse": 1, "rendement": 6, "valeur": 6},
     "b": {"nom": "Pommes de terre", "symbole": "P", "cout": 15, "pousse": 4, "eau_pousse": 1, "rendement": 6, "valeur": 8},
