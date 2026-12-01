@@ -118,7 +118,7 @@ def action_construire_puits(etat):
     return True
 
 def faire_pousser_et_recolter(etat):
-    """Fin de tour : les cultures poussent ; les cultures mûres sont récoltées."""
+    #après fin de la pousse, récolte des cultures
     restantes = []
     for c in etat['cultures_actives']:
         c['tours_restants'] -= 1
@@ -132,7 +132,7 @@ def faire_pousser_et_recolter(etat):
     etat['cultures_actives'] = restantes
 
 def produire_batiments(etat):
-    """Fin de tour : production passive de la grange."""
+    #après 1 choix et les vendeurs passés, fin du tour
     cfg = etat['batiments']['grange']
     if etat['grange_finie'] and etat['tour'] % cfg['frequence_tours'] == 0:
         etat['eau'] += cfg['bonus_eau']
