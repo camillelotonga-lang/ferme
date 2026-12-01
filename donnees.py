@@ -1,10 +1,7 @@
 import json
 
 def charger_json(chemin_fichier):
-    """
-    Charge un fichier JSON sans utiliser os.path.exists.
-    Retourne les donnees si le fichier existe et est valide, sinon None.
-    """
+    #retour de doc, none si pas possible
     try:
         with open(chemin_fichier, "r", encoding="utf-8") as f:
             return json.load(f)
@@ -19,7 +16,7 @@ def charger_batiments():
     if data is None:
         return {
             "grange": {"cout_etape": 5, "etapes_max": 3, "bonus_eau": 2, "frequence_tours": 2},
-            "puits": {"cout_construction": 20, "tour_deblocage": 8, "eau_puisee": 1}
+            "puits": {"cout_construction": 35, "tour_deblocage": 8, "eau_puisee": 1}
         }
     return data
 
