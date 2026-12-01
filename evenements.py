@@ -1,14 +1,9 @@
-"""
-evenements.py - Tirage et gestion des événements aléatoires sans le module os.
-"""
 import random
 
 def gerer_evenement_aleatoire(etat):
-    """
-    Sélectionne et applique un événement aléatoire.
-    """
+    #attribue et applique un event aléatoire
     tirage = random.randint(1, 6)
-    print("\n--- ÉVÉNEMENT DU JOUR ---")
+    print("\n... ÉVÉNEMENT DU JOUR ...")
     if tirage == 1:
         print(" Événement : Pluie battante ! (+1 eau)")
         etat['eau'] += 1
