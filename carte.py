@@ -26,3 +26,14 @@ def afficher_carte(carte):
         print(f"{r_idx} | " + " ".join(ligne) + " |")
     print("   " + "-" * (taille * 2 + 1))
     print("Légende : G = Sol cultivable, . = Terre brute, F = Fleurs, P = Pdt, C = Carottes, A = Pommes, W = Puits\n")
+
+def trouver_case_libre(carte, preferee=(4, 4)):
+    """Retourne la case préférée si libre, sinon la première case libre, sinon None."""
+    r, c = preferee
+    if carte[r][c] in [".", "G"]:
+        return preferee
+    for i, ligne in enumerate(carte):
+        for j, val in enumerate(ligne):
+            if val in [".", "G"]:
+                return (i, j)
+    return None
