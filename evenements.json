@@ -4,14 +4,14 @@
     "nom": "Pluie battante",
     "type": "positif",
     "effet_eau": 1,
-    "description": "Une forte pluie arrose la région (+1 eau)."
+    "description": " (+1 eau)."
   },
   {
     "id": 2,
     "nom": "Marchand généreux",
     "type": "positif",
     "effet_argent": 5,
-    "description": "Un marchand itinérant vous donne une pièce de 5€."
+    "description": "Un marchand itinérant vous donne 5€."
   },
   {
     "id": 3,
