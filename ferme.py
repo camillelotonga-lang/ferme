@@ -218,6 +218,3 @@ def produire_animaux(etat):
         etat['stocks']['egg'] += cfg['oeufs']
         etat['stocks']['lait'] += cfg['laits']
         print(f" Grange : +{cfg['oeufs']} oeufs et +{cfg['laits']} laits produits !")
-
-
-
