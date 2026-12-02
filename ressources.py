@@ -95,3 +95,4 @@ def calculer_score(etat, victoire, max_tours=50):
     print(f" SCORE TOTAL       : {total} points")
     print("=" * 60 + "\n")
     return total
+    
