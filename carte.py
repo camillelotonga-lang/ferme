@@ -1,4 +1,4 @@
-""
+"""
 carte.py - Gestion et affichage de la grille 2D de la ferme (sans le module os).
 "." = case libre, "#" = terre occupée par une plantation, "W" = puits.
 """
