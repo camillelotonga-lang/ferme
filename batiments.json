@@ -2,7 +2,7 @@
   "grange": {
     "nom": "Grange",
     "etapes_max": 3,
-    "cout_etape": 5,
+    "cout": 5,
     "niveau_max": 4,
     "delai_niveau": 5,
     "cout_niveau": 10,
@@ -16,8 +16,8 @@
     "nom": "Puits",
     "tour_deblocage": 8,
     "cout_construction": 20,
-    "eau_puisee_par_action": 1,
-    "symbole_carte": "W",
+    "eau_puisee": 1,
+    "symbole_carte": "O",
     "description": "Permet de puiser de l'eau une fois construit."
   },
   "ferme": {
