@@ -1,29 +1,18 @@
-"""
-carte.py - Gestion et affichage de la grille 2D de la ferme (sans le module os).
-"." = case libre, "#" = terre occupée par une plantation, "W" = puits.
-"""
-
-
-def initialiser_carte(taille=5):
-    """Cree une grille taille x taille entièrement libre."""
-    return [["." for _ in range(taille)] for _ in range(taille)]
-
-
+def initialiser_carte(taille):
+    #carte 5x5 au début
+    return [["." for i in range(taille)] for i in range(taille)]
+    carte[0][0]= "G"
 def agrandir_carte(carte):
-    """Ajoute une colonne et une ligne libres (la carte passe de n à n+1)."""
+    #aggrandir la carte de 1 ligne et 1 colonne
     for ligne in carte:
         ligne.append(".")
     carte.append(["." for _ in range(len(carte[0]))])
 
 
 def afficher_carte(carte):
-    print("\n--- CARTE DE LA FERME ---")
+    print("\n")
     taille = len(carte[0])
     print("    " + " ".join(str(c) for c in range(taille)))
-    print("   " + "-" * (taille * 2 + 1))
-    for r_idx, ligne in enumerate(carte):
-        print(f"{r_idx} | " + " ".join(ligne) + " |")
-    print("   " + "-" * (taille * 2 + 1))
     print("Légende : . = case libre, # = terre occupée (plantation 3x1), W = puits\n")
 
 
