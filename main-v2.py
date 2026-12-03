@@ -1,10 +1,4 @@
 
-"""
-main.py - Boucle principale du jeu de gestion de ferme (CLI, tour par tour).
-Objectif : réunir 500 € en 50 tours maximum (la partie peut finir avant).
-Lancer avec :  python main.py
-Sans POO et sans module os.
-"""
 import random
 
 from donnees import charger_batiments, charger_evenements
